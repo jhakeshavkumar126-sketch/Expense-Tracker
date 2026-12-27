@@ -1,0 +1,18 @@
+{ margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+body { background:#f4f6f9; display:flex; justify-content:center; padding:30px; }
+.container { background:white; width:400px; max-width:100%; padding:25px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); }
+h1 { text-align:center; margin-bottom:20px; }
+.balance { text-align:center; background:#4CAF50; color:white; padding:15px; border-radius:10px; margin-bottom:15px; }
+.summary { display:flex; gap:10px; margin-bottom:20px; }
+.summary div { flex:1; text-align:center; padding:12px; background:#eef2f7; border-radius:10px; }
+#income { color:green; font-weight:bold; }
+#expense { color:red; font-weight:bold; }
+h3 { margin:15px 0 10px; }
+input { width:100%; padding:11px; margin-bottom:10px; border:1px solid #ccc; border-radius:8px; }
+button { width:100%; padding:12px; background:#4CAF50; color:white; border:none; border-radius:8px; cursor:pointer; font-size:16px; }
+button:hover { background:#43a047; }
+ul { list-style:none; }
+li { display:flex; justify-content:space-between; background:#f9f9f9; padding:11px; margin-bottom:8px; border-radius:8px; }
+li.plus { border-right:5px solid green; }
+li.minus { border-right:5px solid red; }
+.delete { width:auto; padding:2px 8px; background:red; font-size:14px; }
